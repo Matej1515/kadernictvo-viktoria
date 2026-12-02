@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaderníctvo Viktória – kaderníctvo v Dolnom Kubíne</title>
+<meta name="description" content="Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne. Strih, farbenie, melír, fúkaná a styling.">
+<link rel="canonical" href="https://kadernictvo-viktoria.trnava.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kaderníctvo Viktória – Dolný Kubín">
+<meta property="og:description" content="Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne.">
+<meta property="og:image" content="/images/og.jpg">
+<meta name="theme-color" content="#3F2E2A">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF7F2;--blush:#F4E7DF;--sand:#EADBC8;--cocoa:#3F2E2A;--caramel:#B07B4F;--caramel-d:#8E5F3A;--muted:#7A6A63;--line:#E7DACD;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--cocoa);background:var(--cream);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.2vw,2.9rem)}
+h2 em,h1 em{font-style:italic;color:var(--caramel)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--caramel-d);font-weight:600;margin-bottom:14px;display:block}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;border:1.5px solid var(--cocoa);transition:.2s;cursor:pointer;font-family:inherit}
+.btn.dark{background:var(--cocoa);color:var(--cream)}
+.btn.dark:hover{background:var(--caramel-d);border-color:var(--caramel-d)}
+.btn.line{background:transparent;color:var(--cocoa)}
+.btn.line:hover{background:var(--cocoa);color:var(--cream)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:.25s}
+header.sc{border-color:var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:76px}
+.hd .logo img{height:46px;width:auto}
+nav{display:flex;align-items:center;gap:30px}
+nav a{text-decoration:none;font-size:.95rem;font-weight:500}
+nav a:not(.btn):hover{color:var(--caramel-d)}
+nav .btn{padding:11px 22px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:1.5px;background:var(--cocoa);margin:6px auto;transition:.25s}
+
+/* hero */
+.hero{padding:56px 0 96px;position:relative}
+.hero .g{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);margin-bottom:22px}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:30em;margin-bottom:32px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.today{display:inline-flex;align-items:center;gap:10px;font-size:.93rem;background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:#5B9A6B;box-shadow:0 0 0 4px rgba(91,154,107,.15)}
+.dot.off{background:#C08A7A;box-shadow:0 0 0 4px rgba(192,138,122,.15)}
+.arch{position:relative;max-width:440px;margin-left:auto;isolation:isolate}
+.arch .ph{border-radius:999px 999px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
+.arch .ph img{width:100%;height:100%;object-fit:cover}
+.arch:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--caramel);border-radius:999px 999px var(--r) var(--r);z-index:-1}
+.strands{position:absolute;width:150px;right:-30px;bottom:40px;color:var(--caramel)}
+.addr-chip{position:absolute;left:-36px;bottom:34px;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:.88rem;line-height:1.4;box-shadow:0 12px 30px -18px rgba(63,46,42,.4)}
+.addr-chip b{display:block;font-family:Fraunces,serif;font-weight:500;font-size:1rem}
+
+/* služby */
+.sl{background:var(--blush)}
+.sl .top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.sl .top p{max-width:26em;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--cream);border-radius:var(--r);padding:36px 30px 34px;position:relative;overflow:hidden}
+.card .n{font-family:Fraunces,serif;font-style:italic;font-size:2.6rem;color:var(--caramel);line-height:1;display:block;margin-bottom:22px}
+.card h3{font-size:1.5rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.98rem}
+.card:after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;border:1px solid var(--sand)}
+.sl .note{margin-top:30px;color:var(--muted);font-size:.95rem}
+.sl .note a{color:var(--caramel-d);font-weight:600}
+
+/* premeny */
+.pm .top{text-align:center;max-width:640px;margin:0 auto 48px}
+.pm .top p{color:var(--muted)}
+.grid{columns:3;column-gap:18px}
+.grid button{break-inside:avoid;display:block;width:100%;margin:0 0 18px;border:0;padding:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;position:relative}
+.grid img{width:100%;height:auto;transition:transform .5s}
+.grid button:hover img{transform:scale(1.03)}
+.grid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(251,247,242,.92);font-size:.8rem;padding:5px 11px;border-radius:999px;font-weight:500}
+.pm .more{text-align:center;margin-top:28px}
+
+/* o nás */
+.on{background:var(--cocoa);color:var(--cream)}
+.on .g{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+.on .eyebrow{color:#E2BE97}
+.on h2{margin-bottom:22px}
+.on p{color:#E9DDD3;margin-bottom:16px;max-width:34em}
+.on .arch{margin:0}
+.on .arch:before{border-color:#E2BE97}
+.on .arch .ph{aspect-ratio:3/4}
+.on .facts{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.on .facts div{border-top:1px solid rgba(226,190,151,.4);padding-top:14px;min-width:150px}
+.on .facts small{display:block;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:#E2BE97;margin-bottom:4px}
+.on .facts b{font-family:Fraunces,serif;font-weight:400;font-size:1.15rem}
+
+/* kontakt */
+.kt .g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px}
+.box h3{font-size:1.45rem;margin-bottom:16px}
+table{width:100%;border-collapse:collapse}
+td{padding:11px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:500}
+tr.now td{color:var(--caramel-d);font-weight:600}
+.obed{margin-top:12px;font-size:.95rem}
+.muted{color:var(--muted);font-size:.93rem}
+.ci{display:grid;gap:16px;margin:26px 0 0}
+.ci small{display:block;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--caramel-d);font-weight:600}
+.ci a{text-decoration:none;font-size:1.08rem;font-weight:500;word-break:break-word}
+.ci a:hover{color:var(--caramel-d)}
+.soc{display:flex;gap:10px;margin-top:4px;flex-wrap:wrap}
+.soc a{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.92rem}
+.map{margin-top:22px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--sand)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:.85rem;font-weight:600;display:block;margin-bottom:5px}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:var(--cream);color:var(--cocoa)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--caramel);outline-offset:1px;border-color:transparent}
+textarea{min-height:96px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--muted);font-weight:400}
+.chk input{width:18px;height:18px;margin-top:3px;flex:none}
+#err{color:#A2483A;font-size:.92rem;min-height:1em}
+#ok{display:none;background:var(--blush);border-radius:12px;padding:18px;font-weight:500}
+.or{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:.9rem;margin:22px 0 14px}
+.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* footer */
+footer{background:var(--cocoa);color:#E9DDD3;padding:56px 0 110px;font-size:.93rem}
+footer .g{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+footer img{height:70px;width:auto}
+footer a{text-decoration:none}
+footer a:hover{color:#E2BE97}
+footer .cp{margin-top:30px;padding-top:20px;border-top:1px solid rgba(233,221,211,.15);font-size:.82rem;color:#B9A89E}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(30,22,20,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:88vh;max-width:min(1100px,94vw);border-radius:10px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%}.lb .nx{right:14px;top:50%}
+
+/* mobile bar */
+.mbar{display:none}
+@media(max-width:960px){
+  .hero .g,.on .g,.kt .g{grid-template-columns:1fr;gap:48px}
+  .arch{margin:0 auto;max-width:380px}
+  .on .arch{max-width:340px;margin:0 auto}
+  .cards{grid-template-columns:1fr}
+  .grid{columns:2}
+}
+@media(max-width:760px){
+  body{font-size:16px}
+  section{padding:68px 0}
+  .wrap{padding:0 20px}
+  .hd{height:66px}.hd .logo img{height:42px}
+  html{scroll-padding-top:74px}
+  .burger{display:block}
+  nav{position:fixed;top:66px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 22px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:.3s;z-index:-1}
+  nav.open{transform:none}
+  nav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  nav .btn{margin-top:16px}
+  header.op .burger span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  header.op .burger span:nth-child(2){opacity:0}
+  header.op .burger span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+  .hero{padding:30px 0 64px}
+  .hero .cta .btn{flex:1}
+  .addr-chip{left:-8px;bottom:18px}
+  .strands{right:-10px;width:110px}
+  .row2{grid-template-columns:1fr}
+  .box{padding:26px 20px}
+  .grid{column-gap:12px}.grid button{margin-bottom:12px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,247,242,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+  .mbar .btn{padding:13px 10px}
+}
+@media(max-width:420px){.grid{columns:1}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Kaderníctvo Viktória – úvod"><img src="/images/logo-na-sirku.svg" alt="Kaderníctvo Viktória" width="240" height="46"></a>
+    <nav id="nav">
+      <a href="#sluzby">Služby</a>
+      <a href="#premeny">Premeny</a>
+      <a href="#o-nas">O nás</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn dark" href="#objednat">Objednať sa</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap g">
+    <div>
+      <span class="eyebrow">Kaderníctvo · <span data-k="mesto">Dolný Kubín</span></span>
+      <h1 data-k="hero_nadpis">Vlasy, v ktorých sa budete cítiť dobre</h1>
+      <p class="lead" data-k="hero_text"></p>
+      <div class="cta">
+        <a class="btn dark" data-tel href="#">Zavolať</a>
+        <a class="btn line" href="#objednat">Objednať sa</a>
+      </div>
+      <span class="today" id="today" hidden></span>
+    </div>
+    <div class="arch">
+      <div class="ph"><img src="/images/blond-vlny.jpg" alt="Blond vlnité vlasy po návšteve kaderníctva" width="676" height="890"></div>
+      <div class="addr-chip"><b>Hviezdoslavovo nám.</b><span data-k="mesto">Dolný Kubín</span></div>
+      <svg class="strands" viewBox="0 0 110 60" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><path d="M2,40 C20,10 44,6 60,20 C74,32 88,30 104,14" stroke-width="1.4"/><path d="M6,46 C24,20 46,16 62,28 C76,39 90,38 106,22" stroke-width="1.2" opacity=".7"/><path d="M12,52 C29,30 48,26 64,36 C78,45 92,45 108,30" stroke-width="1" opacity=".45"/></svg>
+    </div>
+  </div>
+</section>
+
+<section class="sl" id="sluzby">
+  <div class="wrap">
+    <div class="top">
+      <div><span class="eyebrow">Služby</span><h2>Pre dámy, pánov <em>aj deti</em></h2></div>
+      <p>Či ide o nový strih, zmenu farby alebo len osvieženie, radi vám poradíme a postaráme sa o vaše vlasy.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="note">Cenu vám radi povieme vopred – stačí <a data-tel href="#">zavolať</a>.</p>
+  </div>
+</section>
+
+<section class="pm" id="premeny">
+  <div class="wrap">
+    <div class="top"><span class="eyebrow">Naša práca</span><h2>Premeny <em>pred a po</em></h2><p data-k="premeny_text"></p></div>
+    <div class="grid" id="grid"></div>
+    <div class="more" id="more"></div>
+  </div>
+</section>
+
+<section class="on" id="o-nas">
+  <div class="wrap g">
+    <div class="arch"><div class="ph"><img src="/images/vchod.jpg" alt="Vchod do Kaderníctva Viktória na Hviezdoslavovom námestí" loading="lazy" width="1050" height="1400"></div></div>
+    <div>
+      <span class="eyebrow">O nás</span>
+      <h2 data-k="o_nas_nadpis"></h2>
+      <div id="onas"></div>
+      <div class="facts">
+        <div><small>Adresa</small><b data-k="adresa"></b></div>
+        <div><small>Telefón</small><b><a data-tel data-k="telefon" href="#" style="text-decoration:none"></a></b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="kt" id="kontakt">
+  <div class="wrap">
+    <div style="margin-bottom:44px"><span class="eyebrow">Kontakt</span><h2>Tešíme sa <em>na vás</em></h2></div>
+    <div class="g">
+      <div>
+        <div class="box">
+          <h3>Otváracie hodiny</h3>
+          <table><tbody id="hours"></tbody></table>
+          <p class="obed" id="obed"></p>
+          <p class="muted" data-k="hodiny_poznamka" style="margin-top:6px"></p>
+          <div class="ci">
+            <div><small>Adresa</small><span data-k="adresa"></span></div>
+            <div><small>Telefón</small><a data-tel data-k="telefon" href="#"></a></div>
+            <div><small>E-mail</small><a data-mail data-k="email" href="#"></a></div>
+            <div id="socw"><small>Nájdete nás aj na</small><div class="soc" id="soc"></div></div>
+          </div>
+        </div>
+        <div class="map"><iframe id="map" title="Mapa – Kaderníctvo Viktória" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+      <div class="box" id="objednat">
+        <h3>Objednať sa</h3>
+        <p class="muted" style="margin-bottom:20px">Napíšte nám, kedy by vám to vyhovovalo, a ozveme sa vám s presným termínom.</p>
+        <form id="f" novalidate>
+          <div class="row2">
+            <div><label for="meno">Meno a priezvisko *</label><input id="meno" name="meno" autocomplete="name" required></div>
+            <div><label for="tel">Telefón *</label><input id="tel" name="telefon" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div><label for="mail">E-mail</label><input id="mail" name="email" type="email" autocomplete="email"></div>
+          <div><label for="sluzba">Služba *</label><select id="sluzba" name="sluzba" required></select></div>
+          <div class="row2">
+            <div><label for="datum">Preferovaný deň</label><input id="datum" name="datum" type="date"></div>
+            <div><label for="cas">Preferovaný čas</label><select id="cas" name="cas"><option value="">Kedykoľvek</option><option>Doobeda (9:00 – 13:00)</option><option>Poobede (14:00 – 16:00)</option></select></div>
+          </div>
+          <div><label for="pozn">Poznámka</label><textarea id="pozn" name="poznamka" placeholder="Napr. dĺžka vlasov, želaná farba…"></textarea></div>
+          <label class="chk"><input type="checkbox" name="suhlas" id="suhlas"><span>Súhlasím so spracovaním osobných údajov prevádzkovateľom <span data-k="prevadzkovatel"></span> výlučne na účel vybavenia objednávky.</span></label>
+          <p id="err" role="alert"></p>
+          <button class="btn dark" type="submit">Odoslať objednávku</button>
+          <div id="ok">Ďakujeme! Vaša objednávka bola odoslaná. Ozveme sa vám čo najskôr s potvrdením termínu.</div>
+        </form>
+        <div class="or">alebo</div>
+        <a class="btn line" data-tel href="#" style="width:100%">Zavolajte nám</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="g">
+      <img src="/images/logo-biele.svg" alt="Kaderníctvo Viktória" width="120" height="70">
+      <div><span data-k="adresa"></span><br><a data-tel data-k="telefon" href="#"></a> · <a data-mail data-k="email" href="#"></a></div>
+      <div class="soc" id="soc2"></div>
+    </div>
+    <div class="cp">© <span id="yr"></span> Kaderníctvo Viktória, Dolný Kubín</div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn line" data-tel href="#">Zavolať</a><a class="btn dark" href="#objednat">Objednať sa</a></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotografia">
+  <button class="x" id="lbx" aria-label="Zavrieť">×</button>
+  <button class="p" id="lbp" aria-label="Predchádzajúca">‹</button>
+  <img id="lbi" alt="">
+  <button class="nx" id="lbn" aria-label="Ďalšia">›</button>
+</div>
+
+<script>
+{
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const intl=t=>{let d=String(t||'').replace(/\D/g,'');if(d.startsWith('00'))d=d.slice(2);else if(d.startsWith('0'))d='421'+d.slice(1);return d};
+const $=id=>document.getElementById(id);
+let D={},G=[],gi=0;
+$('yr').textContent=new Date().getFullYear();
+
+/* menu */
+const hdr=$('hdr'),nav=$('nav'),bur=$('burger');
+bur.onclick=()=>{const o=nav.classList.toggle('open');hdr.classList.toggle('op',o);bur.setAttribute('aria-expanded',o)};
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');hdr.classList.remove('op');bur.setAttribute('aria-expanded',false)});
+addEventListener('scroll',()=>hdr.classList.toggle('sc',scrollY>10),{passive:true});
+
+/* hodiny */
+const DNI=['nedeľa','pondelok','utorok','streda','štvrtok','piatok','sobota'];
+function dniSet(t){t=String(t).toLowerCase().replace(/\s/g,'');const i=n=>DNI.findIndex(d=>n.startsWith(d.slice(0,2)));
+  const p=t.split(/[–-]/);if(p.length===2){let a=i(p[0]),b=i(p[1]);if(a<0||b<0)return[];const s=[];for(let k=a;;k=(k+1)%7){s.push(k);if(k===b)break}return s}
+  return t.split(',').map(i).filter(x=>x>=0)}
+const tm=s=>{const m=String(s||'').match(/(\d{1,2}):(\d{2}).*?(\d{1,2}):(\d{2})/);return m?[+m[1]*60+ +m[2],+m[3]*60+ +m[4],m[1]+':'+m[2],m[3]+':'+m[4]]:null};
+function hodiny(){
+  const now=new Date(),dd=now.getDay(),mins=now.getHours()*60+now.getMinutes();let msg='';const ob=tm(D.obed);
+  $('hours').innerHTML=(D.hodiny||[]).map(h=>{const today=dniSet(h.dni).includes(dd);
+    if(today){const t=tm(h.cas);
+      if(t){const[a,b,as,bs]=t;
+        if(mins<a)msg=`<span class="dot off"></span>Dnes otvárame o <b>${as}</b>`;
+        else if(mins>=b)msg=`<span class="dot off"></span>Dnes už zatvorené`;
+        else if(ob&&mins>=ob[0]&&mins<ob[1])msg=`<span class="dot off"></span>Obedná prestávka, otvárame o <b>${ob[3]}</b>`;
+        else msg=`<span class="dot"></span>Teraz otvorené, dnes do <b>${bs}</b>`}
+      else msg='<span class="dot off"></span>Dnes zatvorené'}
+    return `<tr${today?' class="now"':''}><td>${esc(h.dni)}</td><td>${esc(h.cas)}</td></tr>`}).join('');
+  $('obed').innerHTML=D.obed?'Obedná prestávka: <b>'+esc(D.obed)+'</b>':'';
+  if(msg){$('today').innerHTML=msg;$('today').hidden=false}}
+
+/* galéria */
+const nahlad=s=>String(s).replace(/(\.[a-z]+)$/i,'-nahlad$1');
+function galeria(){
+  G=(D.premeny||[]).filter(x=>x.foto);if(!G.length){$('premeny').hidden=true;return}
+  $('grid').innerHTML=G.map((x,i)=>`<button type="button" data-i="${i}"><img src="${esc(nahlad(x.foto))}" data-full="${esc(x.foto)}" alt="${esc(x.popis||'Ukážka našej práce')}" loading="lazy">${x.popis?`<figcaption>${esc(x.popis)}</figcaption>`:''}</button>`).join('');
+  $('grid').querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1;im.src=im.dataset.full}}));
+  $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>open(+b.dataset.i));
+  if(D.instagram)$('more').innerHTML=`<a class="btn line" href="${esc(D.instagram)}" target="_blank" rel="noopener">Viac na Instagrame</a>`}
+function open(i){gi=(i+G.length)%G.length;$('lbi').src=G[gi].foto;$('lbi').alt=G[gi].popis||'';$('lb').classList.add('on');document.body.style.overflow='hidden'}
+function close(){$('lb').classList.remove('on');document.body.style.overflow=''}
+$('lbx').onclick=close;$('lbp').onclick=e=>{e.stopPropagation();open(gi-1)};$('lbn').onclick=e=>{e.stopPropagation();open(gi+1)};
+$('lb').onclick=e=>{if(e.target.id==='lb')close()};
+addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(gi-1);if(e.key==='ArrowRight')open(gi+1)});
+
+function render(){
+  if(D.seo_title)document.title=D.seo_title;
+  if(D.seo_description)document.querySelector('meta[name=description]').content=D.seo_description;
+  document.querySelectorAll('[data-k]').forEach(el=>{const v=D[el.dataset.k];if(v!=null&&v!=='')el.textContent=v});
+  $('onas').innerHTML=String(D.o_nas||'').split(/\n+/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('');
+  $('cards').innerHTML=(D.sluzby||[]).map((s,i)=>`<article class="card"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${esc(s.nazov)}</h3><p>${esc(s.text)}</p></article>`).join('');
+  $('sluzba').innerHTML='<option value="">Vyberte službu</option>'+(D.sluzby||[]).map(s=>`<option>${esc(s.nazov)}</option>`).join('')+'<option>Neviem, poraďte mi</option>';
+  hodiny();galeria();
+  document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:+'+intl(D.telefon));
+  document.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+D.email);
+  const so=[D.facebook&&`<a href="${esc(D.facebook)}" target="_blank" rel="noopener">Facebook</a>`,D.instagram&&`<a href="${esc(D.instagram)}" target="_blank" rel="noopener">Instagram</a>`].filter(Boolean).join('');
+  $('soc').innerHTML=so;$('soc2').innerHTML=so;$('socw').hidden=!so;
+  $('map').src='https://maps.google.com/maps?q='+encodeURIComponent(D.mapa||D.adresa||'')+'&z=17&output=embed';
+  const ld={"@context":"https://schema.org","@type":"HairSalon","name":D.nazov,"telephone":D.telefon,"email":D.email,"url":location.origin+'/',"image":location.origin+'/images/og.jpg',"address":{"@type":"PostalAddress","streetAddress":String(D.adresa||'').split(',')[0],"addressLocality":D.mesto,"postalCode":"026 01","addressCountry":"SK"},"sameAs":[D.facebook,D.instagram].filter(Boolean)};
+  const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(ld);document.head.appendChild(s);
+}
+$('datum').min=new Date().toISOString().slice(0,10);
+
+/* odoslanie */
+$('f').addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target,fd=Object.fromEntries(new FormData(f));const err=$('err');err.textContent='';
+  if(!fd.meno||!fd.telefon||!fd.sluzba){err.textContent='Vyplňte, prosím, meno, telefón a službu.';return}
+  if(intl(fd.telefon).length<9){err.textContent='Skontrolujte, prosím, telefónne číslo.';return}
+  if(!f.suhlas.checked){err.textContent='Pre odoslanie je potrebný súhlas so spracovaním údajov.';return}
+  const dat=fd.datum?fd.datum.split('-').reverse().join('. '):'';
+  const body={'Meno':fd.meno,'Telefón':fd.telefon,'E-mail':fd.email||'–','Služba':fd.sluzba,'Preferovaný deň':dat||'–','Preferovaný čas':fd.cas||'–','Poznámka':fd.poznamka||'–',
+    _subject:'Nová objednávka z webu: '+fd.sluzba+' ('+fd.meno+')',_template:'table',_captcha:'false'};
+  if(fd.email)body._replyto=fd.email;
+  const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Odosielam…';
+  try{const r=await fetch('https://formsubmit.co/ajax/'+encodeURIComponent(D.email_objednavky||D.email),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
+    if(!r.ok)throw 0;$('ok').style.display='block';btn.style.display='none';
+  }catch(_){btn.disabled=false;btn.textContent='Odoslať objednávku';
+    err.innerHTML='Objednávku sa nepodarilo odoslať. Zavolajte nám, prosím, na <a href="tel:+'+intl(D.telefon)+'">'+esc(D.telefon)+'</a>.'}
+});
+
+fetch('/site.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{});
+}
+</script>
+</body>
+</html>

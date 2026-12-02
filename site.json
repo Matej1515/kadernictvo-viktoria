@@ -1,0 +1,50 @@
+{
+  "nazov": "Kaderníctvo Viktória",
+  "mesto": "Dolný Kubín",
+  "seo_title": "Kaderníctvo Viktória – kaderníctvo v Dolnom Kubíne",
+  "seo_description": "Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne. Strih, farbenie, melír, fúkaná a styling. Objednajte sa telefonicky alebo cez formulár.",
+  "hero_nadpis": "Vlasy, v ktorých sa budete cítiť dobre",
+  "hero_text": "Dámske, pánske aj detské kaderníctvo priamo na Hviezdoslavovom námestí v Dolnom Kubíne.",
+  "sluzby": [
+    {
+      "nazov": "Dámske kaderníctvo",
+      "text": "Strih, farbenie, melír, fúkaná a vlny. Poradíme vám s farbou aj účesom, ktorý sa hodí k vašim vlasom."
+    },
+    {
+      "nazov": "Pánske kaderníctvo",
+      "text": "Klasické aj moderné pánske strihy, úprava podľa vašich predstáv."
+    },
+    {
+      "nazov": "Detské kaderníctvo",
+      "text": "Strihanie pre deti v pokojnom a príjemnom prostredí, s trpezlivosťou a úsmevom."
+    }
+  ],
+  "premeny_text": "Pár ukážok našej práce – vľavo vlasy pred návštevou, vpravo po nej.",
+  "premeny": [
+    { "foto": "/images/premena-1.jpg", "popis": "Farbenie a vlny" },
+    { "foto": "/images/premena-4.jpg", "popis": "Farbenie a vlny" },
+    { "foto": "/images/premena-2.jpg", "popis": "Melír a vlny" },
+    { "foto": "/images/premena-3.jpg", "popis": "Melír" },
+    { "foto": "/images/premena-5.jpg", "popis": "Farbenie" },
+    { "foto": "/images/premena-6.jpg", "popis": "Melír a strih" },
+    { "foto": "/images/premena-7.jpg", "popis": "Farbenie" },
+    { "foto": "/images/premena-8.jpg", "popis": "Melír" },
+    { "foto": "/images/blond-vlny.jpg", "popis": "Blond a vlny" }
+  ],
+  "o_nas_nadpis": "Malé kaderníctvo v srdci Dolného Kubína",
+  "o_nas": "Nájdete nás na Hviezdoslavovom námestí, v žltej budove s oblúkovým výkladom.\nStaráme sa o dámy, pánov aj deti. Každému sa venujeme v pokoji a bez zhonu, aby ste od nás odchádzali s vlasmi, z ktorých budete mať radosť.",
+  "adresa": "Hviezdoslavovo námestie 1681, 026 01 Dolný Kubín",
+  "mapa": "Hviezdoslavovo námestie 1681, Dolný Kubín",
+  "telefon": "0911 113 110",
+  "email": "mariamelichercikova113@gmail.com",
+  "email_objednavky": "mariamelichercikova113@gmail.com",
+  "facebook": "https://www.facebook.com/share/1d4BzyhS1R/",
+  "instagram": "https://www.instagram.com/kadernictvo_viktoria_/",
+  "hodiny": [
+    { "dni": "Pondelok – Piatok", "cas": "9:00 – 16:00" },
+    { "dni": "Sobota – Nedeľa", "cas": "zatvorené" }
+  ],
+  "obed": "13:00 – 14:00",
+  "hodiny_poznamka": "Najistejšie je objednať sa vopred telefonicky.",
+  "prevadzkovatel": "Kaderníctvo Viktória, Dolný Kubín"
+}
