@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kaderníctvo Viktória – kaderníctvo v Dolnom Kubíne</title>
-<meta name="description" content="Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne. Strih, farbenie, melír, fúkaná a styling.">
+<meta name="description" content="Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne. Strihanie, farbenie, melírovanie, tónovanie, regenerácia, fúkanie a natáčanie vlasov.">
 <link rel="canonical" href="https://kadernictvo-viktoria.trnava.workers.dev/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kaderníctvo Viktória – Dolný Kubín">
@@ -76,6 +76,11 @@ nav .btn{padding:11px 22px}
 .card h3{font-size:1.5rem;margin-bottom:10px}
 .card p{color:var(--muted);font-size:.98rem}
 .card:after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;border:1px solid var(--sand)}
+.chips{margin-top:34px;background:var(--cream);border-radius:var(--r);padding:28px 30px}
+.chips h3{font-size:1.3rem;margin-bottom:16px}
+.chips ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{border:1px solid var(--sand);background:#fff;border-radius:999px;padding:8px 18px;font-size:.95rem;font-weight:500}
+.chips li:before{content:"✦";color:var(--caramel);margin-right:8px;font-size:.8em}
 .sl .note{margin-top:30px;color:var(--muted);font-size:.95rem}
 .sl .note a{color:var(--caramel-d);font-weight:600}
 
@@ -233,6 +238,7 @@ footer .cp{margin-top:30px;padding-top:20px;border-top:1px solid rgba(233,221,21
       <p>Či ide o nový strih, zmenu farby alebo len osvieženie, radi vám poradíme a postaráme sa o vaše vlasy.</p>
     </div>
     <div class="cards" id="cards"></div>
+    <div class="chips" id="chipw"><h3>Čo pre vás robíme</h3><ul id="chips"></ul></div>
     <p class="note">Cenu vám radi povieme vopred – stačí <a data-tel href="#">zavolať</a>.</p>
   </div>
 </section>
@@ -383,6 +389,8 @@ function render(){
   $('onas').innerHTML=String(D.o_nas||'').split(/\n+/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('');
   $('cards').innerHTML=(D.sluzby||[]).map((s,i)=>`<article class="card"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${esc(s.nazov)}</h3><p>${esc(s.text)}</p></article>`).join('');
   $('sluzba').innerHTML='<option value="">Vyberte službu</option>'+(D.sluzby||[]).map(s=>`<option>${esc(s.nazov)}</option>`).join('')+'<option>Neviem, poraďte mi</option>';
+  const po=D.ponuka||[];$('chips').innerHTML=po.map(x=>`<li>${esc(x)}</li>`).join('');$('chipw').hidden=!po.length;
+  $('sluzba').innerHTML='<option value="">Vyberte službu</option>'+[...(D.sluzby||[]).map(s=>s.nazov),...po].map(x=>`<option>${esc(x)}</option>`).join('')+'<option>Neviem, poraďte mi</option>';
   hodiny();galeria();
   document.querySelectorAll('[data-tel]').forEach(a=>a.href='tel:+'+intl(D.telefon));
   document.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+D.email);

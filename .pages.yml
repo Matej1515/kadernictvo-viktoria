@@ -18,6 +18,7 @@ content:
         fields:
           - { name: nazov, label: Názov, type: string }
           - { name: text, label: Popis, type: text }
+      - { name: ponuka, label: Čo robíme (zoznam), type: string, list: true }
       - { name: premeny_text, label: Text pri premenách, type: text }
       - name: premeny
         label: Premeny (fotky)

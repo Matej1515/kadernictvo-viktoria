@@ -2,13 +2,13 @@
   "nazov": "Kaderníctvo Viktória",
   "mesto": "Dolný Kubín",
   "seo_title": "Kaderníctvo Viktória – kaderníctvo v Dolnom Kubíne",
-  "seo_description": "Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne. Strih, farbenie, melír, fúkaná a styling. Objednajte sa telefonicky alebo cez formulár.",
+  "seo_description": "Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne. Strihanie, farbenie, melírovanie, tónovanie, regenerácia, fúkanie a natáčanie vlasov.",
   "hero_nadpis": "Vlasy, v ktorých sa budete cítiť dobre",
   "hero_text": "Dámske, pánske aj detské kaderníctvo priamo na Hviezdoslavovom námestí v Dolnom Kubíne.",
   "sluzby": [
     {
       "nazov": "Dámske kaderníctvo",
-      "text": "Strih, farbenie, melír, fúkaná a vlny. Poradíme vám s farbou aj účesom, ktorý sa hodí k vašim vlasom."
+      "text": "Strihanie, farbenie, melírovanie, tónovanie, fúkanie a natáčanie. Poradíme vám s farbou aj účesom, ktorý sa hodí k vašim vlasom."
     },
     {
       "nazov": "Pánske kaderníctvo",
@@ -79,5 +79,15 @@
   ],
   "obed": "13:00 – 14:00",
   "hodiny_poznamka": "Najistejšie je objednať sa vopred telefonicky.",
-  "prevadzkovatel": "Kaderníctvo Viktória, Dolný Kubín"
+  "prevadzkovatel": "Kaderníctvo Viktória, Dolný Kubín",
+  "ponuka": [
+    "Strihanie",
+    "Farbenie",
+    "Melírovanie",
+    "Tónovanie",
+    "Regenerácia vlasov",
+    "Ošetrenie a hydratácia",
+    "Fúkanie",
+    "Natáčanie vlasov"
+  ]
 }
