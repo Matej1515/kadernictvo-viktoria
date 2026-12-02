@@ -1,0 +1,45 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: web
+    label: Obsah webu
+    type: file
+    path: site.json
+    format: json
+    fields:
+      - { name: nazov, label: Názov, type: string }
+      - { name: hero_nadpis, label: Hlavný nadpis, type: string }
+      - { name: hero_text, label: Text pod nadpisom, type: text }
+      - name: sluzby
+        label: Služby
+        type: object
+        list: true
+        fields:
+          - { name: nazov, label: Názov, type: string }
+          - { name: text, label: Popis, type: text }
+      - { name: premeny_text, label: Text pri premenách, type: text }
+      - name: premeny
+        label: Premeny (fotky)
+        type: object
+        list: true
+        fields:
+          - { name: foto, label: Fotka, type: image }
+          - { name: popis, label: Popis, type: string }
+      - { name: o_nas_nadpis, label: O nás – nadpis, type: string }
+      - { name: o_nas, label: O nás – text, type: text }
+      - { name: adresa, label: Adresa, type: string }
+      - { name: telefon, label: Telefón, type: string }
+      - { name: email, label: E-mail, type: string }
+      - { name: email_objednavky, label: E-mail pre objednávky, type: string }
+      - { name: facebook, label: Facebook, type: string }
+      - { name: instagram, label: Instagram, type: string }
+      - name: hodiny
+        label: Otváracie hodiny
+        type: object
+        list: true
+        fields:
+          - { name: dni, label: Dni, type: string }
+          - { name: cas, label: Čas, type: string }
+      - { name: obed, label: Obedná prestávka, type: string }
+      - { name: hodiny_poznamka, label: Poznámka k hodinám, type: string }

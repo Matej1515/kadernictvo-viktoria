@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kaderníctvo Viktória – Dolný Kubín">
 <meta property="og:description" content="Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne.">
-<meta property="og:image" content="/images/og.jpg">
+<meta property="og:image" content="https://kadernictvo-viktoria.trnava.workers.dev/images/og.jpg">
 <meta name="theme-color" content="#3F2E2A">
 <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
@@ -48,7 +48,9 @@ nav .btn{padding:11px 22px}
 .burger span{display:block;width:24px;height:1.5px;background:var(--cocoa);margin:6px auto;transition:.25s}
 
 /* hero */
-.hero{padding:56px 0 96px;position:relative}
+.hero{padding:56px 0 96px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-12vw;top:-10vw;width:56vw;height:56vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,#F4E7DF 0%,rgba(244,231,223,0) 70%);z-index:-1}
+.hero .wrap{position:relative;z-index:1}
 .hero .g{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
 .hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);margin-bottom:22px}
 .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:30em;margin-bottom:32px}
@@ -117,6 +119,10 @@ tr.now td{color:var(--caramel-d);font-weight:600}
 .ci a:hover{color:var(--caramel-d)}
 .soc{display:flex;gap:10px;margin-top:4px;flex-wrap:wrap}
 .soc a{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.92rem}
+.find{margin-top:22px;display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;background:var(--blush);border-radius:var(--r);padding:14px}
+.find img{border-radius:12px;aspect-ratio:3/4;object-fit:cover;width:100%;height:auto}
+.find b{font-family:Fraunces,serif;font-weight:500;font-size:1.15rem;display:block;margin-bottom:4px}
+.find p{color:var(--muted);font-size:.95rem}
 .map{margin-top:22px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--sand)}
 .map iframe{width:100%;height:100%;border:0;display:block}
 form{display:grid;gap:14px}
@@ -271,6 +277,7 @@ footer .cp{margin-top:30px;padding-top:20px;border-top:1px solid rgba(233,221,21
             <div id="socw"><small>Nájdete nás aj na</small><div class="soc" id="soc"></div></div>
           </div>
         </div>
+        <div class="find"><img src="/images/budova-nahlad.jpg" alt="Žltá budova s Kaderníctvom Viktória na Hviezdoslavovom námestí" loading="lazy" width="525" height="700"><div><b>Ako nás nájdete</b><p>Žltá budova na Hviezdoslavovom námestí, vchod pod oblúkom s nápisom Kaderníctvo.</p></div></div>
         <div class="map"><iframe id="map" title="Mapa – Kaderníctvo Viktória" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
       </div>
       <div class="box" id="objednat">
