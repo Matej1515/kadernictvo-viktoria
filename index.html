@@ -55,7 +55,6 @@ nav .btn{padding:11px 22px}
 .hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);margin-bottom:22px}
 .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:30em;margin-bottom:32px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-.today{display:inline-flex;align-items:center;gap:10px;font-size:.93rem;background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:999px}
 .dot{width:8px;height:8px;border-radius:50%;background:#5B9A6B;box-shadow:0 0 0 4px rgba(91,154,107,.15)}
 .dot.off{background:#C08A7A;box-shadow:0 0 0 4px rgba(192,138,122,.15)}
 .arch{position:relative;max-width:440px;margin-left:auto;isolation:isolate}
@@ -221,7 +220,6 @@ footer .cp{margin-top:30px;padding-top:20px;border-top:1px solid rgba(233,221,21
         <a class="btn dark" data-tel href="#">Zavolať</a>
         <a class="btn line" href="#objednat">Objednať sa</a>
       </div>
-      <span class="today" id="today" hidden></span>
     </div>
     <div class="arch">
       <div class="ph"><img src="/images/blond-vlny.jpg" alt="Blond vlnité vlasy po návšteve kaderníctva" width="676" height="890"></div>
@@ -348,24 +346,9 @@ nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open')
 addEventListener('scroll',()=>hdr.classList.toggle('sc',scrollY>10),{passive:true});
 
 /* hodiny */
-const DNI=['nedeľa','pondelok','utorok','streda','štvrtok','piatok','sobota'];
-function dniSet(t){t=String(t).toLowerCase().replace(/\s/g,'');const i=n=>DNI.findIndex(d=>n.startsWith(d.slice(0,2)));
-  const p=t.split(/[–-]/);if(p.length===2){let a=i(p[0]),b=i(p[1]);if(a<0||b<0)return[];const s=[];for(let k=a;;k=(k+1)%7){s.push(k);if(k===b)break}return s}
-  return t.split(',').map(i).filter(x=>x>=0)}
-const tm=s=>{const m=String(s||'').match(/(\d{1,2}):(\d{2}).*?(\d{1,2}):(\d{2})/);return m?[+m[1]*60+ +m[2],+m[3]*60+ +m[4],m[1]+':'+m[2],m[3]+':'+m[4]]:null};
 function hodiny(){
-  const now=new Date(),dd=now.getDay(),mins=now.getHours()*60+now.getMinutes();let msg='';const ob=tm(D.obed);
-  $('hours').innerHTML=(D.hodiny||[]).map(h=>{const today=dniSet(h.dni).includes(dd);
-    if(today){const t=tm(h.cas);
-      if(t){const[a,b,as,bs]=t;
-        if(mins<a)msg=`<span class="dot off"></span>Dnes otvárame o <b>${as}</b>`;
-        else if(mins>=b)msg=`<span class="dot off"></span>Dnes už zatvorené`;
-        else if(ob&&mins>=ob[0]&&mins<ob[1])msg=`<span class="dot off"></span>Obedná prestávka, otvárame o <b>${ob[3]}</b>`;
-        else msg=`<span class="dot"></span>Teraz otvorené, dnes do <b>${bs}</b>`}
-      else msg='<span class="dot off"></span>Dnes zatvorené'}
-    return `<tr${today?' class="now"':''}><td>${esc(h.dni)}</td><td>${esc(h.cas)}</td></tr>`}).join('');
-  $('obed').innerHTML=D.obed?'Obedná prestávka: <b>'+esc(D.obed)+'</b>':'';
-  if(msg){$('today').innerHTML=msg;$('today').hidden=false}}
+  $('hours').innerHTML=(D.hodiny||[]).map(h=>`<tr><td>${esc(h.dni)}</td><td>${esc(h.cas)}</td></tr>`).join('');
+  $('obed').innerHTML=D.obed?'Obedná prestávka: <b>'+esc(D.obed)+'</b>':'';}
 
 /* galéria */
 const nahlad=s=>String(s).replace(/(\.[a-z]+)$/i,'-nahlad$1');
