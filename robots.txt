@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kadernictvo-viktoria.trnava.workers.dev/sitemap.xml
+Sitemap: https://kadernictvoviktoria.sk/sitemap.xml
