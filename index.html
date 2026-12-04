@@ -11,6 +11,7 @@
 <meta property="og:description" content="Dámske, pánske a detské kaderníctvo na Hviezdoslavovom námestí v Dolnom Kubíne.">
 <meta property="og:image" content="https://kadernictvoviktoria.sk/images/og.jpg">
 <meta name="theme-color" content="#3F2E2A">
+<meta name="color-scheme" content="only light">
 <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -88,7 +89,7 @@ nav .btn{padding:11px 22px}
 .pm .top p{color:var(--muted)}
 .grid{columns:3;column-gap:18px}
 .grid button{break-inside:avoid;display:block;width:100%;margin:0 0 18px;border:0;padding:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;position:relative}
-.grid img{width:100%;height:auto;transition:transform .5s}
+.grid img{width:100%;height:auto;min-height:120px;background:var(--sand);transition:transform .5s}
 .grid button:hover img{transform:scale(1.03)}
 .grid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(251,247,242,.92);font-size:.8rem;padding:5px 11px;border-radius:999px;font-weight:500}
 .pm .more{text-align:center;margin-top:28px}
@@ -354,7 +355,7 @@ function hodiny(){
 const nahlad=s=>String(s).replace(/(\.[a-z]+)$/i,'-nahlad$1');
 function galeria(){
   G=(D.premeny||[]).filter(x=>x.foto);if(!G.length){$('premeny').hidden=true;return}
-  $('grid').innerHTML=G.map((x,i)=>`<button type="button" data-i="${i}"><img src="${esc(nahlad(x.foto))}" data-full="${esc(x.foto)}" alt="${esc(x.popis||'Ukážka našej práce')}" loading="lazy">${x.popis?`<figcaption>${esc(x.popis)}</figcaption>`:''}</button>`).join('');
+  $('grid').innerHTML=G.map((x,i)=>`<button type="button" data-i="${i}"><img src="${esc(nahlad(x.foto))}" data-full="${esc(x.foto)}" alt="${esc(x.popis||'Ukážka našej práce')}" decoding="async">${x.popis?`<figcaption>${esc(x.popis)}</figcaption>`:''}</button>`).join('');
   $('grid').querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1;im.src=im.dataset.full}}));
   $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>open(+b.dataset.i));
   if(D.instagram)$('more').innerHTML=`<a class="btn line" href="${esc(D.instagram)}" target="_blank" rel="noopener">Viac na Instagrame</a>`}
